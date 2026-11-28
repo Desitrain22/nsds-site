@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-27T17:45:55.999Z",
+  "generatedAt": "2026-11-28T16:25:49.366Z",
   "run": {
-    "id": "46042810977",
-    "url": "https://github.com/Desitrain22/nsds-site/actions/runs/46042810977",
+    "id": "46164420051",
+    "url": "https://github.com/Desitrain22/nsds-site/actions/runs/46164420051",
     "sync": "success",
-    "adopt": "failure"
+    "adopt": "success"
   },
   "totals": {
     "shows": 23,
