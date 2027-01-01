@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:29:49.998Z",
+  "generatedAt": "2027-01-01T23:49:05.421Z",
   "submissions": [
     {
       "show": "October 2026 (NYC)",
@@ -12,7 +12,7 @@
       "performers": 12,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:27:56.507Z"
+      "lastProgressAt": "2027-01-01T23:42:06.323Z"
     },
     {
       "show": "June 2026 (NYTW)",
@@ -25,7 +25,7 @@
       "performers": 10,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:27:51.162Z"
+      "lastProgressAt": "2027-01-01T23:42:00.595Z"
     },
     {
       "show": "June 2024 (NYTW Community Show)",
@@ -38,7 +38,7 @@
       "performers": 9,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:28:00.801Z"
+      "lastProgressAt": "2027-01-01T23:43:02.943Z"
     },
     {
       "show": "July 2024 (NYC)",
@@ -51,7 +51,7 @@
       "performers": 1,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:28:52.935Z"
+      "lastProgressAt": "2027-01-01T23:45:01.865Z"
     },
     {
       "show": "June 2024 (NYC Tech Week)",
@@ -64,7 +64,7 @@
       "performers": 8,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:28:46.419Z"
+      "lastProgressAt": "2027-01-01T23:44:05.482Z"
     },
     {
       "show": "February 2026 (NYC)",
@@ -77,7 +77,7 @@
       "performers": 9,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:28:57.147Z"
+      "lastProgressAt": "2027-01-01T23:46:00.475Z"
     },
     {
       "show": "December 2025 (NYC)",
@@ -90,7 +90,7 @@
       "performers": 8,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:29:02.179Z"
+      "lastProgressAt": "2027-01-01T23:48:39.998Z"
     },
     {
       "show": "August 2026 (Anime NYC)",
@@ -103,7 +103,7 @@
       "performers": 11,
       "errors": 0,
       "lastError": null,
-      "lastProgressAt": "2027-01-01T17:28:06.126Z"
+      "lastProgressAt": "2027-01-01T23:43:58.831Z"
     }
   ]
 }
